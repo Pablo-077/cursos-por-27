@@ -610,7 +610,7 @@ font-size:15px;
 
 
 /* =====================
-       PAINÃIS
+       PAINÃÂIS
 ===================== */
 
 
@@ -791,7 +791,7 @@ font-size:15px;
 
 
 /* =====================
-       MENU LATERAL - NOVA MECÃNICA
+       MENU LATERAL - NOVA MECÃÂNICA
 ===================== */
 
 .menu-panel{
@@ -852,7 +852,7 @@ font-size:15px;
     filter:drop-shadow(0 0 5px rgba(212,175,55,.45));
 }
 
-/* SeleÃ§Ã£o persistente: o Ãºltimo item escolhido continua destacado. */
+/* SeleÃÂ§ÃÂ£o persistente: o ÃÂºltimo item escolhido continua destacado. */
 .menu-item.selected{
     color:var(--gold);
     background:rgba(212,175,55,.08);
@@ -1036,7 +1036,7 @@ font-size:15px;
 
 
 /* =====================
-       CONTEÃDO
+       CONTEÃÂDO
 ===================== */
 
 
@@ -1064,6 +1064,389 @@ font-size:15px;
 
 
 }
+
+
+/* =====================
+   PÃGINA SOBRE A PMX
+   ===================== */
+
+.about-page{
+    display:none;
+    position:fixed;
+    top:225px;
+    right:0;
+    bottom:0;
+    left:0;
+    z-index:2;
+    overflow-y:auto;
+    overflow-x:hidden;
+    background:#050505;
+    color:#f5f5f5;
+    scroll-behavior:smooth;
+    overscroll-behavior:contain;
+    -webkit-overflow-scrolling:touch;
+}
+
+.about-page *{box-sizing:border-box}
+
+.about-wrap{
+    width:100%;
+    max-width:1500px;
+    margin:0 auto;
+}
+
+.about-kicker{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    color:var(--gold);
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:1.7px;
+    text-transform:uppercase;
+}
+
+.about-kicker::before{
+    content:"";
+    width:34px;
+    height:1px;
+    background:var(--gold);
+}
+
+.about-hero{
+    min-height:360px;
+    display:grid;
+    grid-template-columns: .9fr 1.1fr;
+    align-items:center;
+    position:relative;
+    isolation:isolate;
+    overflow:hidden;
+    border-bottom:1px solid rgba(212,175,55,.55);
+    background:#080808;
+}
+
+.about-hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:-1;
+    background:
+      linear-gradient(90deg,#050505 0%,rgba(5,5,5,.96) 30%,rgba(5,5,5,.55) 58%,rgba(5,5,5,.12) 100%),
+      url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=85") center/cover no-repeat;
+}
+
+.about-hero-copy{
+    padding:58px clamp(28px,5vw,76px);
+    max-width:680px;
+}
+
+.about-hero h1{
+    margin:18px 0 12px;
+    font-size:clamp(34px,5vw,58px);
+    line-height:1.05;
+    letter-spacing:-1.8px;
+}
+
+.about-hero h1 span,
+.about-highlight{color:var(--gold)}
+
+.about-hero p{
+    max-width:470px;
+    color:#dedede;
+    font-size:16px;
+    line-height:1.65;
+}
+
+.about-button{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    margin-top:22px;
+    padding:12px 17px;
+    border:1px solid var(--gold);
+    border-radius:6px;
+    color:var(--gold);
+    background:rgba(0,0,0,.35);
+    font:600 13px Arial,Helvetica,sans-serif;
+    text-decoration:none;
+    cursor:pointer;
+    transition:background .25s ease,transform .25s ease;
+}
+
+.about-button:hover{
+    background:rgba(212,175,55,.12);
+    transform:translateY(-2px);
+}
+
+.about-story{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    min-height:300px;
+    border-bottom:1px solid rgba(212,175,55,.2);
+}
+
+.about-photo{
+    min-height:290px;
+    overflow:hidden;
+    background:#111;
+}
+
+.about-photo img{
+    display:block;
+    width:100%;
+    height:100%;
+    min-height:290px;
+    object-fit:cover;
+}
+
+.about-copy{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:42px clamp(28px,5vw,72px);
+}
+
+.about-copy h2{
+    margin:13px 0 14px;
+    font-size:clamp(24px,3vw,34px);
+    line-height:1.15;
+}
+
+.about-copy p{
+    margin:0 0 10px;
+    color:#d0d0d0;
+    font-size:15px;
+    line-height:1.65;
+}
+
+.about-mission{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    border-bottom:1px solid rgba(212,175,55,.25);
+    background:linear-gradient(110deg,#050505,#0b0b0b);
+}
+
+.about-info-card{
+    display:flex;
+    align-items:center;
+    gap:24px;
+    min-height:170px;
+    padding:30px clamp(25px,6vw,85px);
+}
+
+.about-info-card + .about-info-card{
+    border-left:1px solid rgba(212,175,55,.45);
+}
+
+.about-line-icon{
+    flex:0 0 58px;
+    color:var(--gold);
+    font-size:42px;
+    line-height:1;
+    text-align:center;
+}
+
+.about-info-card h3{
+    margin-bottom:8px;
+    font-size:22px;
+}
+
+.about-info-card p{
+    max-width:390px;
+    color:#ccc;
+    font-size:14px;
+    line-height:1.55;
+}
+
+.about-values{
+    padding:42px clamp(22px,5vw,70px) 48px;
+    text-align:center;
+    border-bottom:1px solid rgba(212,175,55,.35);
+}
+
+.about-section-title{
+    margin:12px 0 8px;
+    font-size:clamp(25px,3vw,34px);
+}
+
+.about-section-intro{
+    color:#c9c9c9;
+    font-size:14px;
+    line-height:1.6;
+}
+
+.about-value-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    margin-top:32px;
+}
+
+.about-value{
+    padding:8px 18px;
+}
+
+.about-value + .about-value{
+    border-left:1px solid rgba(212,175,55,.4);
+}
+
+.about-value-icon{
+    display:block;
+    margin-bottom:12px;
+    color:var(--gold);
+    font-size:34px;
+}
+
+.about-value h3{
+    margin-bottom:7px;
+    font-size:16px;
+}
+
+.about-value p{
+    color:#c8c8c8;
+    font-size:13px;
+    line-height:1.5;
+}
+
+.about-commitment{
+    display:grid;
+    grid-template-columns:.9fr 1.1fr;
+    min-height:300px;
+    border-bottom:1px solid rgba(212,175,55,.4);
+    background:#080808;
+}
+
+.about-commitment .about-copy{padding-top:38px;padding-bottom:38px}
+.about-commitment .about-photo img{min-height:300px}
+
+.about-future{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    min-height:270px;
+    border-bottom:1px solid rgba(212,175,55,.45);
+}
+
+.about-future .about-photo img{min-height:270px}
+
+.about-footer{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:22px;
+    padding:26px clamp(24px,4vw,55px);
+    background:#020202;
+}
+
+.about-footer-brand{
+    color:var(--gold);
+    font-size:34px;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+.about-footer-brand small{
+    display:block;
+    margin-top:2px;
+    color:#d8bd70;
+    font-size:11px;
+    letter-spacing:1.5px;
+}
+
+.about-footer-links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:22px;
+}
+
+.about-footer-links a{
+    color:#ddd;
+    font-size:13px;
+    text-decoration:none;
+}
+
+.about-footer-links a:hover{color:var(--gold)}
+
+.about-footer-bottom{
+    display:flex;
+    justify-content:space-between;
+    gap:16px;
+    padding:13px 28px;
+    border-top:1px solid rgba(212,175,55,.35);
+    color:#aaa;
+    font-size:11px;
+    background:#020202;
+}
+
+/* RevelaÃ§Ã£o suave conforme cada seÃ§Ã£o entra na Ã¡rea visÃ­vel. */
+.about-reveal{
+    opacity:0;
+    transform:translateY(24px);
+    transition:opacity .75s ease,transform .75s ease;
+    will-change:opacity,transform;
+}
+
+.about-reveal.is-visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.about-reveal-delay-1{transition-delay:.12s}
+.about-reveal-delay-2{transition-delay:.22s}
+.about-reveal-delay-3{transition-delay:.32s}
+
+@media (prefers-reduced-motion:reduce){
+    .about-reveal{
+        opacity:1;
+        transform:none;
+        transition:none;
+    }
+    .about-page{scroll-behavior:auto}
+}
+
+@media(max-width:760px){
+    .about-page{top:225px}
+    .about-hero{
+        min-height:370px;
+        grid-template-columns:1fr;
+    }
+    .about-hero::before{
+        background:
+          linear-gradient(90deg,rgba(0,0,0,.94),rgba(0,0,0,.72)),
+          url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85") center/cover no-repeat;
+    }
+    .about-hero-copy{padding:42px 25px}
+    .about-hero h1{font-size:36px}
+    .about-hero p{font-size:14px}
+    .about-story,.about-commitment,.about-future{grid-template-columns:1fr}
+    .about-story .about-photo{order:0}
+    .about-story .about-copy{order:1}
+    .about-photo,.about-photo img{min-height:220px}
+    .about-copy{padding:32px 25px}
+    .about-copy h2{font-size:26px}
+    .about-copy p{font-size:14px}
+    .about-mission{grid-template-columns:1fr}
+    .about-info-card{min-height:140px;padding:25px}
+    .about-info-card + .about-info-card{
+        border-left:0;
+        border-top:1px solid rgba(212,175,55,.3);
+    }
+    .about-values{padding:35px 18px}
+    .about-value-grid{grid-template-columns:1fr 1fr;row-gap:24px}
+    .about-value:nth-child(3){border-left:0}
+    .about-value:nth-child(3),.about-value:nth-child(4){border-top:1px solid rgba(212,175,55,.25);padding-top:22px}
+    .about-commitment .about-photo{order:2}
+    .about-future .about-photo{order:2}
+    .about-footer{align-items:flex-start;flex-direction:column}
+    .about-footer-links{gap:14px}
+    .about-footer-bottom{flex-direction:column;padding:13px 20px}
+}
+
+@media(max-width:420px){
+    .about-hero h1{font-size:31px}
+    .about-value{padding-left:10px;padding-right:10px}
+    .about-info-card{gap:16px}
+    .about-line-icon{flex-basis:45px;font-size:34px}
+}
+
 </style>
 
 </head>
@@ -1250,6 +1633,126 @@ Em breve...
 
 
 </div>
+
+
+<!-- PÃGINA SOBRE A PMX -->
+<section class="about-page" id="aboutPage" aria-label="Sobre a PMX">
+  <div class="about-wrap">
+
+    <section class="about-hero">
+      <div class="about-hero-copy about-reveal">
+        <span class="about-kicker">Sobre a PMX</span>
+        <h1>PMX â <span>A New Standard</span></h1>
+        <p>Mais que uma loja, uma empresa criada para oferecer novas possibilidades no mundo digital, aproximando pessoas de produtos, ferramentas e experiÃªncias que fazem a diferenÃ§a.</p>
+        <button class="about-button" type="button" onclick="document.getElementById('aboutStory').scrollIntoView({behavior:'smooth'})">
+          ConheÃ§a nossa histÃ³ria <span aria-hidden="true">â</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="about-story" id="aboutStory">
+      <div class="about-photo about-reveal">
+        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1400&q=85" alt="Ambiente de trabalho moderno e iluminado" loading="lazy">
+      </div>
+      <div class="about-copy about-reveal about-reveal-delay-1">
+        <span class="about-kicker">Nossa histÃ³ria</span>
+        <h2>Tudo comeÃ§ou com uma ideia simples: <span class="about-highlight">democratizar o acesso ao digital.</span></h2>
+        <p>A PMX nasceu da vontade de construir uma empresa diferente: uma plataforma que reÃºna produtos digitais, conhecimento e soluÃ§Ãµes Ãºteis em um sÃ³ lugar.</p>
+        <p>Desde o inÃ­cio, nossa proposta Ã© tornar a experiÃªncia de descobrir, escolher e adquirir produtos digitais mais simples, organizada e confiÃ¡vel.</p>
+      </div>
+    </section>
+
+    <section class="about-mission">
+      <article class="about-info-card about-reveal">
+        <div class="about-line-icon" aria-hidden="true">â</div>
+        <div>
+          <h3>Nossa MissÃ£o</h3>
+          <p>Oferecer soluÃ§Ãµes digitais de qualidade, com uma experiÃªncia simples, segura e acessÃ­vel para diferentes necessidades.</p>
+        </div>
+      </article>
+      <article class="about-info-card about-reveal about-reveal-delay-1">
+        <div class="about-line-icon" aria-hidden="true">â</div>
+        <div>
+          <h3>Nossa VisÃ£o</h3>
+          <p>Construir uma referÃªncia em produtos digitais e desenvolver um ecossistema completo, Ãºtil e em constante evoluÃ§Ã£o.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="about-values">
+      <div class="about-reveal">
+        <span class="about-kicker">Nossos valores</span>
+        <h2 class="about-section-title">O que nos move.</h2>
+        <p class="about-section-intro">PrincÃ­pios que orientam nossas escolhas e a maneira como queremos construir a PMX.</p>
+      </div>
+      <div class="about-value-grid">
+        <article class="about-value about-reveal">
+          <span class="about-value-icon" aria-hidden="true">â§</span>
+          <h3>InovaÃ§Ã£o</h3>
+          <p>Buscar novas ideias e maneiras melhores de fazer.</p>
+        </article>
+        <article class="about-value about-reveal about-reveal-delay-1">
+          <span class="about-value-icon" aria-hidden="true">â§</span>
+          <h3>Qualidade</h3>
+          <p>Valorizar cada detalhe e entregar o melhor possÃ­vel.</p>
+        </article>
+        <article class="about-value about-reveal about-reveal-delay-2">
+          <span class="about-value-icon" aria-hidden="true">â</span>
+          <h3>Acessibilidade</h3>
+          <p>Tornar o universo digital mais simples para todos.</p>
+        </article>
+        <article class="about-value about-reveal about-reveal-delay-3">
+          <span class="about-value-icon" aria-hidden="true">â</span>
+          <h3>ConfianÃ§a</h3>
+          <p>Construir relaÃ§Ãµes transparentes e duradouras.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-commitment">
+      <div class="about-copy about-reveal">
+        <span class="about-kicker">Nosso compromisso</span>
+        <h2>Sempre com <span class="about-highlight">vocÃª.</span></h2>
+        <p>Nosso compromisso vai alÃ©m de disponibilizar produtos. Queremos oferecer uma experiÃªncia clara e agradÃ¡vel, com informaÃ§Ãµes organizadas, atenÃ§Ã£o ao cliente e cuidado em cada etapa.</p>
+        <p>A confianÃ§a de quem escolhe a PMX Ã© parte essencial do que queremos construir.</p>
+        <button class="about-button" type="button" onclick="document.querySelector('.content').style.display='flex';document.getElementById('aboutPage').style.display='none';document.body.dataset.pmxPage='produtos';window.dispatchEvent(new CustomEvent('pmx:navigate',{detail:{page:'produtos'}}));">
+          Explorar nossos produtos <span aria-hidden="true">â</span>
+        </button>
+      </div>
+      <div class="about-photo about-reveal about-reveal-delay-1">
+        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1400&q=85" alt="Equipe colaborando em um ambiente de trabalho" loading="lazy">
+      </div>
+    </section>
+
+    <section class="about-future">
+      <div class="about-photo about-reveal">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1400&q=85" alt="Vista urbana ao entardecer" loading="lazy">
+      </div>
+      <div class="about-copy about-reveal about-reveal-delay-1">
+        <span class="about-kicker">Nosso futuro</span>
+        <h2>Construindo algo ainda <span class="about-highlight">maior.</span></h2>
+        <p>A PMX estÃ¡ apenas comeÃ§ando. Nosso objetivo Ã© crescer, ampliar nossas possibilidades e desenvolver novas experiÃªncias e serviÃ§os digitais.</p>
+        <p>Queremos construir uma empresa que evolua junto com as necessidades das pessoas e contribua cada vez mais para o universo digital.</p>
+        <p class="about-highlight"><strong>O futuro da PMX estÃ¡ sendo construÃ­do passo a passo.</strong></p>
+      </div>
+    </section>
+
+    <footer class="about-footer">
+      <div class="about-footer-brand">PMX<small>A NEW STANDARD</small></div>
+      <nav class="about-footer-links" aria-label="NavegaÃ§Ã£o do rodapÃ©">
+        <a href="#" onclick="return false">InÃ­cio</a>
+        <a href="#" onclick="return false">Produtos</a>
+        <a href="#" onclick="return false">Sobre a PMX</a>
+        <a href="#" onclick="return false">Suporte</a>
+      </nav>
+    </footer>
+    <div class="about-footer-bottom">
+      <span>Â© 2026 PMX. Todos os direitos reservados.</span>
+      <span>Construindo um mundo digital melhor.</span>
+    </div>
+
+  </div>
+</section>
 
 
 
@@ -1525,12 +2028,12 @@ overlay.classList.remove("active");
 
 const items = document.querySelectorAll(".menu-item");
 
-/* Recupera a Ãºltima opÃ§Ã£o escolhida, inclusive ao reabrir a pÃ¡gina. */
+/* Recupera a ÃÂºltima opÃÂ§ÃÂ£o escolhida, inclusive ao reabrir a pÃÂ¡gina. */
 let savedPage = null;
 try {
     savedPage = localStorage.getItem("pmxSelectedPage");
 } catch (error) {
-    /* Se o armazenamento estiver bloqueado, a seleÃ§Ã£o ainda funciona nesta visita. */
+    /* Se o armazenamento estiver bloqueado, a seleÃÂ§ÃÂ£o ainda funciona nesta visita. */
 }
 
 if (savedPage) {
@@ -1543,6 +2046,50 @@ if (savedPage) {
     }
 }
 
+const aboutPage = document.getElementById("aboutPage");
+const contentArea = document.querySelector(".content");
+
+function showPMXPage(page){
+    const isAbout = page === "sobre";
+    aboutPage.style.display = isAbout ? "block" : "none";
+    contentArea.style.display = isAbout ? "none" : "flex";
+    if (isAbout) {
+        aboutPage.scrollTop = 0;
+        startAboutReveal();
+    }
+}
+
+let aboutObserver = null;
+function startAboutReveal(){
+    if (aboutObserver) aboutObserver.disconnect();
+
+    const revealItems = aboutPage.querySelectorAll(".about-reveal");
+    if (!("IntersectionObserver" in window)) {
+        revealItems.forEach(element => element.classList.add("is-visible"));
+        return;
+    }
+
+    aboutObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        root: aboutPage,
+        threshold: 0.12,
+        rootMargin: "0px 0px -35px 0px"
+    });
+
+    revealItems.forEach(element => {
+        element.classList.remove("is-visible");
+        aboutObserver.observe(element);
+    });
+}
+
+showPMXPage(savedPage || "");
+
 items.forEach(item => {
     item.addEventListener("click", () => {
         items.forEach(option => option.classList.remove("selected"));
@@ -1554,14 +2101,16 @@ items.forEach(item => {
         try {
             localStorage.setItem("pmxSelectedPage", page);
         } catch (error) {
-            /* MantÃ©m o destaque visual mesmo sem acesso ao armazenamento. */
+            /* MantÃÂ©m o destaque visual mesmo sem acesso ao armazenamento. */
         }
 
         window.dispatchEvent(
             new CustomEvent("pmx:navigate", { detail: { page } })
         );
 
-        /* Aguarda a animaÃ§Ã£o de seleÃ§Ã£o terminar antes de fechar o menu. */
+        showPMXPage(page);
+
+        /* Aguarda a animaÃÂ§ÃÂ£o de seleÃÂ§ÃÂ£o terminar antes de fechar o menu. */
         setTimeout(() => {
             closePanels();
         }, 350);
